@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Single-File Site</title>
+  <style>
+    /* Modern, clean styling */
+    :root {
+      --bg: #f8fafc;
+      --text: #0f172a;
+      --accent: #2563eb;
+      --card: #ffffff;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      margin: 0;
+      padding: 2rem 1rem;
+      display: flex;
+      justify-content: center;
+    }
+
+    main {
+      max-width: 650px;
+      width: 100%;
+    }
+
+    header {
+      margin-bottom: 2rem;
+    }
+
+    h1 {
+      margin-bottom: 0.5rem;
+    }
+
+    .card {
+      background: var(--card);
+      padding: 1.5rem;
+      border-radius: 8px;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+      margin-bottom: 1.5rem;
+    }
+
+    button {
+      background-color: var(--accent);
+      color: white;
+      border: none;
+      padding: 0.6rem 1.2rem;
+      border-radius: 6px;
+      font-size: 1rem;
+      cursor: pointer;
+    }
+
+    button:hover {
+      opacity: 0.9;
+    }
+  </style>
+</head>
+<body>
+
+  <main>
+    <header>
+      <h1>Hello, World!</h1>
+      <p>Welcome to my single-file GitHub Pages website.</p>
+    </header>
+
+    <section class="card">
+      <h2>About This Page</h2>
+      <p>Everything—HTML structure, CSS styling, and JavaScript interactivity—lives inside one <code>index.html</code> file.</p>
+      <button id="demo-btn">Click Me</button>
+      <p id="message" style="margin-top: 1rem; font-weight: bold;"></p>
+    </section>
+  </main>
+
+  <script>
+    // Simple interactive JavaScript
+    const button = document.getElementById('demo-btn');
+    const message = document.getElementById('message');
+    let count = 0;
+
+    button.addEventListener('click', () => {
+      count++;
+      message.textContent = `You clicked the button ${count} time${count === 1 ? '' : 's'}!`;
+    });
+  </script>
+
+</body>
+</html>
